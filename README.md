@@ -1,6 +1,9 @@
-# Homebrew Tap for Git File Vault
+# billxc's Homebrew Tap
 
-This is the official Homebrew tap for [Git File Vault (gfv)](https://github.com/billxc/git-file-vault).
+Personal Homebrew tap with the following formulas:
+
+- **gfv** – [Git File Vault](https://github.com/billxc/git-file-vault), tool for managing dotfiles across machines.
+- **claude** – [Claude Code](https://docs.anthropic.com/claude/docs/claude-code), Anthropic's official CLI for Claude, pinned to a specific upstream binary release.
 
 ## Installation
 
@@ -8,14 +11,16 @@ This is the official Homebrew tap for [Git File Vault (gfv)](https://github.com/
 # Add this tap
 brew tap billxc/tap
 
-# Install gfv
+# Install a formula
 brew install gfv
+brew install claude
 ```
 
 Or install directly with one command:
 
 ```bash
 brew install billxc/tap/gfv
+brew install billxc/tap/claude
 ```
 
 ## About Git File Vault
