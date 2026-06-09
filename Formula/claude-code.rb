@@ -6,11 +6,6 @@ class ClaudeCode < Formula
 
   base_url = "https://downloads.claude.ai/claude-code-releases/#{version}"
 
-  livecheck do
-    url "https://downloads.claude.ai/claude-code-releases/stable"
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
-  end
-
   on_macos do
     if Hardware::CPU.arm?
       url "#{base_url}/darwin-arm64/claude"
